@@ -56,6 +56,7 @@ This list is intended for developers, marketers, researchers, and content creato
 - [Facebook Ads Manager](https://www.facebook.com/adsmanager/) – Manage and analyze Facebook ad campaigns.
 - [Facebook Creative Hub](https://www.facebook.com/ads/creativehub/) – Mock up and preview Facebook ads.
 - [AdEspresso](https://adespresso.com/) – Facebook Ads management and optimization tool.
+- [Digital Scholar Facebook Ads Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) — Preview a single-image Facebook feed ad in a browser and export a PNG for creative review.
 
 ## Third-Party Tools
 
