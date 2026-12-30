@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of high-quality tools, libraries, resources, and guides for working with Facebook.
 
@@ -61,6 +61,7 @@ This list is intended for developers, marketers, researchers, and content creato
 - [Buffer](https://buffer.com/) – Social media scheduling and analytics platform.
 - [Sofia](https://www.sofia-post.com/en) – Draft and schedule Facebook posts from a shared social media calendar.
 - [Zapier Facebook Integrations](https://zapier.com/apps/facebook/integrations) – Automate workflows between Facebook and other services.
+- [Voltura Reel Player](https://reels.voltura.se/) – Chrome extension for fullscreen Facebook Reels and Stories with adjustable playback speed, precise seeking, segment looping, and zoom controls.
 
 ## Communities & Forums
 
@@ -70,10 +71,10 @@ This list is intended for developers, marketers, researchers, and content creato
 
 ## Related Awesome Lists
 
-- **[Awesome Social Media](https://github.com/brandonhimpfen/awesome-social-media)**
-- **[Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing)**
-- **[Awesome OSINT](https://github.com/brandonhimpfen/awesome-osint)**
-- **[Awesome Internet Freedom](https://github.com/brandonhimpfen/awesome-internet-freedom)**
+- [Awesome Social Media](https://github.com/awelist/awesome-social-media)
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing)
+- [Awesome OSINT](https://github.com/awelist/awesome-osint)
+- [Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom)
 
 ## Contribute
 
