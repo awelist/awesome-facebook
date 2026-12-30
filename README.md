@@ -60,6 +60,7 @@ This list is intended for developers, marketers, researchers, and content creato
 - [Hootsuite](https://hootsuite.com/) – Multi-platform social media management tool supporting Facebook.
 - [Buffer](https://buffer.com/) – Social media scheduling and analytics platform.
 - [Sofia](https://www.sofia-post.com/en) – Draft and schedule Facebook posts from a shared social media calendar.
+- [Voltura Reel Player](https://reels.voltura.se/) - Free Chrome extension for fullscreen Facebook Reels and Stories with adjustable playback speed, zoom, and section looping.
 - [Zapier Facebook Integrations](https://zapier.com/apps/facebook/integrations) – Automate workflows between Facebook and other services.
 
 ## Communities & Forums
